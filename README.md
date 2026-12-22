@@ -1,6 +1,6 @@
 # AlembicSensLabs
 
-AlembicSensLabs (Alembic Sensual Labs) is Software for modding games by Gust, Omega Force, Team Ninja, etc. All software this repository will hold are powered by Dart and C, just depends on how i'm feeling. Sometimes I want to write in Dart, other times C. In the end the result is the same, you get luxurious compiled software with no dependencies. Also no CLIs, this repository is for software!
+AlembicSensLabs (Alembic Sensual Labs) is Software for modding games by Gust and Team Ninja. All software this repository will hold are powered by Dart and C, just depends on how i'm feeling. Sometimes I want to write in Dart, other times C. In the end the result is the same, you get luxurious compiled software with no dependencies. Also no CLIs, this repository is for software!
 
 # Planned Software as part of the AlembicSensLabs
 
