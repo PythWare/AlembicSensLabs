@@ -4,7 +4,27 @@ AlembicSensLabs (Alembic Sensual Labs) is Software for modding games by Gust and
 
 # Planned Software as part of the AlembicSensLabs
 
-Celica Meshworks (3D map modding related), Celica SoftPAKs (handles Gust PAKs and other features modders will appreciate for general modding), Celica Shadeworks (G1S/G2S Shader related), Celica Motionworks (G1A/G2A related, primarily serves to convert G1A/G2A animations to more standard animation formats and import new animations), etc.
+Celica Meshworks (3D map modding related), Celica SoftTouch (handles Gust PAKs and other features modders will appreciate for general modding), Celica Shadeworks (G1S/G2S Shader related), Celica Motionworks (G1A/G2A related, primarily serves to convert G1A/G2A animations to more standard animation formats and import new animations), etc.
+
+# Celica SoftTouch
+
+Celica SoftTouch is reactive software powered by Dart, it's meant to unpack Atelier games and supports making the Atelier games read loose file mods so that repacking is never needed. I'll show the GUI with a few screenshots (each screenshot shows a different material being used) and 2 gifs to show the reactiveness (tho the visual quality in the gif is reduced due to file size, the actual GUI is much more detailed than what the gif shows). In short, the GUI is meant to be extremely sensual.
+
+This is the menu, the buttons act like they have a body. They notice tha cursor coming and lean toward it. Stroking them slowly causes them to blush, it makes them sweat and breathe faster. When pressed they sink in like skin, flicking away makes em jiggle. If you focus all yur attention on 1 button the others get jealous and glow green, the jealousy can be disabled tho. if the cursor leaves they start pining, looking in the direction the cursor is at and trying to almost reach out to it like it's beggin for you to come back
+
+The look comes from shaders. Here they make the sweat drops bend what's behind them, the oil shine, and light glow through the edges. Each button has its own material (skin, latex, velvet, satin, lace) but in the settings you can set all buttons to use the same material if preferred. I'm still working on it, planning to add more features.
+
+<img width="1916" height="1080" alt="ct1" src="https://github.com/user-attachments/assets/82b34598-0bd3-4be9-9732-ce4b55235ffb" />
+
+<img width="1916" height="1079" alt="ct2" src="https://github.com/user-attachments/assets/849e5c1f-e4ff-4946-82c2-a023699e8033" />
+
+<img width="1917" height="1080" alt="ct3" src="https://github.com/user-attachments/assets/79a4f66a-fa1b-4afa-90a5-8f7bbf1a06d4" />
+
+<img width="862" height="624" alt="c4" src="https://github.com/user-attachments/assets/970004f9-34b1-48b6-8e0e-eee06d63a8f6" />
+
+<img width="540" height="580" alt="c5" src="https://github.com/user-attachments/assets/7ec955ab-e6e3-4319-84c4-a0d1ee6a174f" />
+
+<img width="351" height="377" alt="c6" src="https://github.com/user-attachments/assets/3fe5f092-44e0-4502-8d56-e2667de01764" />
 
 # About Celica Meshworks
 
