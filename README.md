@@ -20,7 +20,7 @@ The look comes from shaders. Here they make the sweat drops bend what's behind t
 
 <img width="1917" height="1080" alt="ct3" src="https://github.com/user-attachments/assets/79a4f66a-fa1b-4afa-90a5-8f7bbf1a06d4" />
 
-<img width="862" height="624" alt="c4" src="https://github.com/user-attachments/assets/970004f9-34b1-48b6-8e0e-eee06d63a8f6" />
+<img width="1910" height="1080" alt="ct4" src="https://github.com/user-attachments/assets/0e469ab5-0444-45c8-9504-4a75cfe1ea62" />
 
 <img width="540" height="580" alt="c5" src="https://github.com/user-attachments/assets/7ec955ab-e6e3-4319-84c4-a0d1ee6a174f" />
 
